@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@vueup/vue-quill": "^1.2.0",
+    "caniuse-lite": "^1.0.30001759",
+    "lucide-vue-next": "^0.556.0",
+    "quill": "^2.0.3"
+  },
+  "devDependencies": {
+    "@inertiajs/vue3": "^2.2.19",
+    "@laravel/vite-plugin-wayfinder": "^0.1.7",
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/vite": "^4.1.17",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "laravel-vite-plugin": "^2.0.1",
+    "tailwindcss": "^4.1.17",
+    "vite": "^7.3.0",
+    "vite-plugin-run": "^0.6.1",
+    "vue": "^3.5.25"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "type": "module"
+}
